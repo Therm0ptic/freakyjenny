@@ -1,4 +1,3 @@
-<!DOCTYPE html>
 <html lang="en" class="dark"><head><script data-bard-client-injected="true">
   document.addEventListener('input', (event) => {
     if (event.target && (event.target.isContentEditable || event.target.hasAttribute('contenteditable'))) {
